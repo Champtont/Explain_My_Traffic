@@ -1,0 +1,7 @@
+* Trying 93.184.216.34:443...
+* Connected to example.com (93.184.216.34) port 443 (#0)
+* ALPN, offering h2
+* ALPN, server accepted to use h2
+* SSL connection using TLSv1.3 / AEAD-AES256-GCM-SHA384
+> GET / HTTP/2
+< HTTP/2 200

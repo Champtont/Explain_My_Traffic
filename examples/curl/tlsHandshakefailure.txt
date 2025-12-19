@@ -1,0 +1,5 @@
+* Connected to internal-api.local (172.16.0.10) port 443 (#0)
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+* TLSv1.3 (IN), TLS alert, internal error (592):
+* error:14094438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error
+* Closing connection 0

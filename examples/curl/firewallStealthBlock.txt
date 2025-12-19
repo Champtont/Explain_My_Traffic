@@ -1,0 +1,5 @@
+* Trying 192.168.1.50:8080...
+* TCP_NODELAY set
+* Connection timed out after 30001 milliseconds
+* Closing connection 0
+curl: (28) Connection timed out after 30001 milliseconds
